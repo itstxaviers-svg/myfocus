@@ -11,7 +11,7 @@ export interface Payment { id:string; amount:number; paidAt:string; currency:Inc
 export interface ChildMonthlyNote { text:string; createdAt:number; updatedAt:number }
 export interface Child { id:string; name:string; guardian?:string; contact?:string; notes?:string; monthlyNotes?:Record<string,ChildMonthlyNote>; payments:Payment[]; createdAt:number; updatedAt?:number }
 export interface Group { id:string; name:string; description?:string; scheduleWeekdays:Weekday[]; children:Child[]; createdAt:number }
-export interface Expense { id:string; amount:number; spentAt:string; currency:IncomeCurrency; note:string; createdAt:number; updatedAt?:number }
+export interface Expense { id:string; amount:number; spentAt:string; currency:IncomeCurrency; note:string; category?:string; createdAt:number; updatedAt?:number }
 export type AttendanceLedger = Record<string,Record<string,string[]>>;
 export interface PeriodDay { note?:string; updatedAt:number }
 export interface PeriodMarker { id:string; kind?:'ring'|'custom'; title:string; date:string; time:string; note?:string; reminderMinutesBefore:number[]; repeatDays?:number; completedAt?:number; lastCompletedAt?:number; createdAt:number }

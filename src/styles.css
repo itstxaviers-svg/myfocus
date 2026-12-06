@@ -526,6 +526,12 @@ body, button, input, textarea, select {
 
 /* Personal expenses page. */
 .expenses-page { display: grid; gap: 17px; }
+.expense-category { padding: 12px; border: 2px solid #e8a1ba; border-radius: 18px; background: #fffaf2; }
+.expense-category summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; color: #173a74; cursor: pointer; }
+.expense-category summary span { display: grid; gap: 4px; }
+.expense-category summary small { color: #756c83; font-size: 11px; }
+.expense-category summary b { color: #bd4778; white-space: nowrap; }
+.expense-category>.expense-list { margin-top: 10px; }
 .expenses-hero { display: grid; grid-template-columns: 72px minmax(220px,1fr) minmax(260px,.72fr); align-items: center; gap: 13px; padding: 18px 20px; border: 3px solid #e36e9c; border-radius: 26px; background: linear-gradient(135deg,#fffaf0,#ffe4ec 62%,#e8ddff); box-shadow: 0 7px 0 #cb5a84,0 14px 25px rgba(105,52,84,.17),inset 0 0 0 4px #fff0f3; }
 .expenses-hero>img { width: 66px; height: 66px; object-fit: contain; filter: drop-shadow(0 4px 4px rgba(219,77,133,.22)); }
 .expenses-intro small,.expenses-toolbar small { color: #df3f7e; font-size: 10px; font-weight: 700; letter-spacing: 1.2px; }
